@@ -32,7 +32,7 @@ I learn best by shipping working systems—connecting software architecture with
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **[Coelethe](https://github.com/Zodease/Coelethe)** | 2D Game Development | `Unity (URP)` `C#` | 2D action-platformer prototype featuring custom movement & melee/nature skill combat, HitStop feedback, Enemy AI, procedural VFX, checkpoint/camera systems, and custom Unity Editor automation tools. |
+| **[Coelethe](https://github.com/Zodease/Coelethe)** | 2D Game Development | `Unity 6 (URP)` `C#` `Krita` | 2D pixel-art action-platformer (hack-and-slash + shooter) exploring inner conflict with 4 planned playable characters; featuring Umaria's dual-dagger & nature skill combat, HitStop, Enemy AI, procedural VFX, and custom Unity Editor tools. |
 | **[TeknoCeri UAV Vision System](https://github.com/Zodease/teknoceri-uav-vision-system)** | Autonomous UAV & CV | `Python` `OpenCV` `MAVLink` `C#` `Raspberry Pi` | Modular fixed-wing UAV vision & mission suite for Cube Orange (ArduPlane) + Raspberry Pi 4/5: live video streaming, target detection, MAVLink telemetry bridge, Ground Control Station, and a C# Mission Planner plugin. |
 | **[Gesture Music Studio](https://github.com/Zodease/gesture-music-studio)** | Computer Vision & Audio | `Python` `OpenCV` `MediaPipe` `NumPy` `SoundDevice` | Real-time webcam-driven music synthesizer tracking hand, pose, and face landmarks to play pentatonic scales, gesture-triggered semitone shifts, and chord progressions. |
 | **[Graduate & Career Tracking System](https://github.com/Zodease/GraduateandCareerTrackingSystem)** | Web Development | `HTML5` `CSS3` `JavaScript` `JSON` | Lightweight web-based tracking interface for graduate and career records. |
