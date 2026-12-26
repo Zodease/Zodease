@@ -49,6 +49,7 @@ I learn best by shipping working systems—connecting software architecture with
 - **Game & Graphics:** `Unity (2D / URP)` · `Shader/VFX Prototyping` · `Unity Editor Tooling`
 - **Vision, AI & Embedded:** `OpenCV` · `MediaPipe` · `NumPy` · `Raspberry Pi (Picamera2)` · `MAVLink / ArduPilot` · `YOLO / NCNN`
 - **Web & Engineering:** `ASP.NET MVC` · `Git` · `GitHub` · `GitHub Actions`
+- **Spoken Languages:** Turkish (Native) · English (**B2 Upper-Intermediate** — 100% English-medium Software Engineering program at ATÜ)
 
 ---
 
